@@ -1,0 +1,72 @@
+/* Estilos personalizados para la aplicación de Gestión de Reservas */
+
+body {
+    background-color: #f8f9fa;
+    padding-top: 20px;
+}
+
+.header {
+    background-color: #0d6efd;
+    color: white;
+    padding: 20px 0;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.form-container {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.table-container {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.btn-edit {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: black;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+.is-invalid {
+    border-color: #dc3545;
+}
+
+.invalid-feedback {
+    display: block;
+}
+
+/* Estilos para la tabla responsiva */
+.table-responsive {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Mejoras visuales para los botones de acción */
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+/* Estilos para el modal de confirmación */
+.modal-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.modal-footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+}
